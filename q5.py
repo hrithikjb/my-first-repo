@@ -7,12 +7,12 @@ choice = input("enter your word or ('q' to quit): ")
 
 while True:
     if choice in x:
-        print("this is an auxiliary verb")  # ✅ fixed line (comment removed)
+        print("this is an auxiliary verb") 
     elif choice == 'q':
         break
     else:
         print("please proceed again")
 
-    # ✅ added this line so it keeps asking again
+    
     choice = input("enter your word or ('q' to quit): ")
 
